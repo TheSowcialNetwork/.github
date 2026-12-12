@@ -68,7 +68,7 @@ out the exact code from any video.
 
 ## Contributing
 
-Everyone is welcome. Start with [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the
+Everyone is welcome. Start with [`CONTRIBUTING.md`](https://github.com/TheSowcialNetwork/.github/blob/main/CONTRIBUTING.md) for the
 global ground rules and the code of conduct, then dive into whichever repo you
 fancy.
 
